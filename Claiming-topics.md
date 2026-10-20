@@ -28,6 +28,8 @@ Open the claim page from the Quick-mod tools, the **Manage claim** link or the M
 | **Release claim** | Removes the claim, so anyone can claim the topic. | The holder, and administrators |
 | **Take over claim** | Makes another moderator's claim yours, with the note in the box. The claim's date starts again. | Administrators |
 
+**Release claim** and **Take over claim** ask *Are you sure?* first. **No** goes back to the claim page without changing anything.
+
 Other moderators can see who holds a claim and its note, but cannot change it.
 
 "Administrators" means users with the administrator permission described in [[Settings and permissions]], in forums where they can also claim topics.
